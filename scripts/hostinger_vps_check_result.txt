@@ -1,0 +1,45 @@
+=== node -v || true ===
+v22.23.1
+
+=== npm -v || true ===
+10.9.8
+
+=== cd /root/dovix-main && ls -la ===
+total 572
+drwxr-xr-x  11 root root   4096 Jun 30 16:51 .
+drwx------   8 root root   4096 Jun 30 16:51 ..
+-rw-rw-rw-   1 root root    334 Jun 30 14:29 .gitignore
+drwxr-xr-x   2 root root   4096 Jun 30 16:48 .lovable
+drwxr-xr-x   4 root root   4096 Jun 30 16:51 .output
+-rw-rw-rw-   1 root root     92 Jun 30 14:29 .prettierignore
+-rw-rw-rw-   1 root root     90 Jun 30 14:29 .prettierrc
+drwxr-xr-x   4 root root   4096 Jun 30 16:48 .venv
+drwxr-xr-x   3 root root   4096 Jun 30 16:48 .wrangler
+-rw-rw-rw-   1 root root    480 Jun 30 14:29 AGENTS.md
+-rw-rw-rw-   1 root root    517 Jun 30 15:52 HOSTINGER_DEPLOYMENT.md
+-rw-rw-rw-   1 root root 181820 Jun 30 14:29 bun.lock
+-rw-rw-rw-   1 root root    386 Jun 30 14:29 bunfig.toml
+-rw-rw-rw-   1 root root    503 Jun 30 14:29 components.json
+-rw-rw-rw-   1 root root    517 Jun 30 15:52 ecosystem.config.cjs
+-rw-rw-rw-   1 root root   1250 Jun 30 14:29 eslint.config.js
+drwxr-xr-x   2 root root   4096 Jun 30 16:51 logs
+-rw-rw-rw-   1 root root    444 Jun 30 15:52 nginx.hostinger.conf.example
+drwxr-xr-x 296 root root  12288 Jun 30 16:51 node_modules
+-rw-rw-rw-   1 root root 290254 Jun 30 16:51 package-lock.json
+-rw-rw-rw-   1 root root   3119 Jun 30 15:52 package.json
+drwxr-xr-x   2 root root   4096 Jun 30 16:48 public
+drwxr-xr-x   2 root root   4096 Jun 30 16:48 scripts
+drwxr-xr-x   7 root root   4096 Jun 30 16:48 src
+-rw-rw-rw-   1 root root    672 Jun 30 14:29 tsconfig.json
+-rw-rw-rw-   1 root root    811 Jun 30 14:29 vite.config.ts
+-rw-rw-rw-   1 root root    212 Jun 30 15:48 wrangler.toml
+
+=== cd /root/dovix-main && pwd ===
+/root/dovix-main
+
+=== cd /root/dovix-main && test -f package.json && echo package.json exists ===
+package.json exists
+
+=== cd /root/dovix-main && test -f scripts/deploy-hostinger.sh && echo deploy script exists ===
+deploy script exists
+

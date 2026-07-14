@@ -1,0 +1,185 @@
+=== cd /root/dovix-main && npm install --no-audit --no-fund ===
+[1G[0K⠙[1G[0K⠹[1G[0K⠸[1G[0K
+up to date in 656ms
+[1G[0K⠸[1G[0K
+=== cd /root/dovix-main && npm run build ===
+
+> build
+> vite build
+
+[1G[0K[33mThe plugin "vite-tsconfig-paths" is detected. Vite now supports tsconfig paths resolution natively via the [1mresolve.tsconfigPaths[22m option. You can remove the plugin and set [1mresolve.tsconfigPaths: true[22m in your Vite config instead.[39m
+[36mvite v8.1.0 [32mbuilding client environment for production...[36m[39m
+[2Ktransforming (71) [2msrc/routes/technologies.tsx[0m[2Ktransforming (69) [2msrc/routes/terms.tsx[0m[2Ktransforming (70) [2msrc/routes/__root.tsx[0m[2Ktransforming (113) [2mnode_modules/@tanstack/start-client-core/dist/esm/createS[2Ktransforming (114) [2mnode_modules/@tanstack/start-client-core/dist/esm/createM[2Ktransforming (183) [2mnode_modules/use-sync-external-store/cjs/use-sync-externa[2Ktransforming (266) [2mnode_modules/lucide-react/dist/esm/createLucideIcon.js[0[2Ktransforming (267) [2mnode_modules/framer-motion/dist/es/motion/features/layout[2Ktransforming (539) [2mnode_modules/motion-dom/dist/es/animation/waapi/utils/is-[2K[32m✓[0m 549 modules transformed.
+[2Krendering chunks (1)...[2Krendering chunks (2)...[2Krendering chunks (3)...[2Krendering chunks (4)...[2Krendering chunks (5)...[2Krendering chunks (6)...[2Krendering chunks (7)...[2Krendering chunks (8)...[2Krendering chunks (9)...[2Krendering chunks (10)...[2Krendering chunks (11)...[2Krendering chunks (12)...[2Krendering chunks (13)...[2Krendering chunks (14)...[2Krendering chunks (15)...[2Krendering chunks (16)...[2Krendering chunks (17)...[2Krendering chunks (18)...[2Krendering chunks (19)...[2Krendering chunks (20)...[2Krendering chunks (21)...[2Krendering chunks (22)...[2Krendering chunks (23)...[2Krendering chunks (24)...[2Krendering chunks (25)...[2Krendering chunks (26)...[2Krendering chunks (27)...[2Krendering chunks (28)...[2Kcomputing gzip size...
+[2K[2m.output/public/[0m[2massets/[0m[32mSecondpng-DdlSzCCb.jpeg       [0m[1;2m   40.38 kB[0m
+[2m.output/public/[0m[2massets/[0m[32mfourthpng-qEfJdx2z.png        [0m[1;2m   94.56 kB[0m
+[2m.output/public/[0m[2massets/[0m[32mlogoNewUpdate-D1Sxtzoq.png    [0m[1;2m  147.25 kB[0m
+[2m.output/public/[0m[2massets/[0m[32mDnew-DoJcYwGe.jpeg            [0m[1;2m  153.81 kB[0m
+[2m.output/public/[0m[2massets/[0m[32mMohPng-BJMlmzEI.jpeg          [0m[1;2m  213.01 kB[0m
+[2m.output/public/[0m[2massets/[0m[32mDovixVi-BSEsZO5u.mp4          [0m[1;2m1,762.91 kB[0m
+[2m.output/public/[0m[2massets/[0m[35mstyles-BtUk4BgI.css           [0m[1;2m  114.80 kB[0m[2m │ gzip:  17.59 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mcircle-check-BfQDtg2w.js      [0m[1;2m    0.16 kB[0m[2m │ gzip:   0.16 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mwifi-iLMv7-FK.js              [0m[1;2m    0.26 kB[0m[2m │ gzip:   0.19 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mgraduation-cap-DsRivzPR.js    [0m[1;2m    0.32 kB[0m[2m │ gzip:   0.23 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mbuilding-BWCeini6.js          [0m[1;2m    0.55 kB[0m[2m │ gzip:   0.27 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mshield-kz001zDn.js            [0m[1;2m    0.61 kB[0m[2m │ gzip:   0.35 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mstethoscope-Bj_pIaW0.js       [0m[1;2m    0.80 kB[0m[2m │ gzip:   0.42 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mlegal-FO8qCuWW.js             [0m[1;2m    0.81 kB[0m[2m │ gzip:   0.40 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mcookies-CoZHCspR.js           [0m[1;2m    1.27 kB[0m[2m │ gzip:   0.60 kB[0m
+[2m.output/public/[0m[2massets/[0m[36msitemap-BONWhgPS.js           [0m[1;2m    1.35 kB[0m[2m │ gzip:   0.68 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mworkflow-CwHixS5z.js          [0m[1;2m    1.49 kB[0m[2m │ gzip:   0.59 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mtechnologies-DosG1mOU.js      [0m[1;2m    1.51 kB[0m[2m │ gzip:   0.85 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mNeuralBackground-BbF7Q730.js  [0m[1;2m    1.74 kB[0m[2m │ gzip:   0.96 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mterms-CNVyI-bj.js             [0m[1;2m    1.98 kB[0m[2m │ gzip:   0.84 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mprivacy-Dn9qG1Q5.js           [0m[1;2m    2.11 kB[0m[2m │ gzip:   0.96 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mblog-CEmGSCrn.js              [0m[1;2m    2.21 kB[0m[2m │ gzip:   1.11 kB[0m
+[2m.output/public/[0m[2massets/[0m[36msolutions-xBzlMu_Q.js         [0m[1;2m    2.57 kB[0m[2m │ gzip:   1.25 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mapply-DjHuObIr.js             [0m[1;2m    2.72 kB[0m[2m │ gzip:   1.09 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mproducts-BKy8NKOl.js          [0m[1;2m    2.72 kB[0m[2m │ gzip:   1.38 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mai-research-Udii6QBj.js       [0m[1;2m    2.81 kB[0m[2m │ gzip:   1.31 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mprojects-Dx4bzmUV.js          [0m[1;2m    4.58 kB[0m[2m │ gzip:   1.83 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mservices-DBOQTo1X.js          [0m[1;2m    6.49 kB[0m[2m │ gzip:   2.95 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mindustries-DHfGY146.js        [0m[1;2m    6.50 kB[0m[2m │ gzip:   2.77 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mcareers-BxyKA9sx.js           [0m[1;2m    6.92 kB[0m[2m │ gzip:   2.43 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mcase-studies-Du4qqfLC.js      [0m[1;2m   11.24 kB[0m[2m │ gzip:   3.83 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mabout-uh-me9z0.js             [0m[1;2m   22.99 kB[0m[2m │ gzip:   6.22 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mroutes-Cm6aiPHP.js            [0m[1;2m   23.20 kB[0m[2m │ gzip:   7.05 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mfaq-CrfF-PNW.js               [0m[1;2m   42.90 kB[0m[2m │ gzip:  14.18 kB[0m
+[2m.output/public/[0m[2massets/[0m[36mindex-Css7q99V.js             [0m[33;1m  530.26 kB[0m[2m │ gzip: 166.02 kB[0m
+
+[32m✓ built in 1.65s[39m
+[2K[1G[33m[plugin builtin:vite-reporter] [33;1m
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[0m[39m
+[36mvite v8.1.0 [32mbuilding ssr environment for production...[36m[39m
+[2Ktransforming (41) [2msrc/routes/portfolio.tsx[0m[2Ktransforming (63) [2mnode_modules/@tanstack/start-client-core/dist/esm/createCs[2Ktransforming (76) [2msrc/components/ui/accordion.tsx[0m[2Ktransforming (100) [2msrc/assets/DovixVi.mp4[0m[2K[32m✓[0m 101 modules transformed.
+[2Krendering chunks (1)...[2Krendering chunks (2)...[2Krendering chunks (3)...[2Krendering chunks (4)...[2Krendering chunks (5)...[2Krendering chunks (6)...[2Krendering chunks (7)...[2Krendering chunks (8)...[2Krendering chunks (9)...[2Krendering chunks (10)...[2Krendering chunks (11)...[2Krendering chunks (12)...[2Krendering chunks (13)...[2Krendering chunks (14)...[2Krendering chunks (15)...[2Krendering chunks (16)...[2Krendering chunks (17)...[2Krendering chunks (18)...[2Krendering chunks (19)...[2Krendering chunks (20)...[2Krendering chunks (21)...[2Krendering chunks (22)...[2Krendering chunks (23)...[2Krendering chunks (24)...[2Krendering chunks (25)...[2Krendering chunks (26)...[2Krendering chunks (27)...[2Krendering chunks (28)...[2Krendering chunks (29)...[2Krendering chunks (30)...[2Kcomputing gzip size...
+[2K[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[32mSecondpng-DdlSzCCb.jpeg                 [0m[1;2m   40.38 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[32mfourthpng-qEfJdx2z.png                  [0m[1;2m   94.56 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[32mlogoNewUpdate-D1Sxtzoq.png              [0m[1;2m  147.25 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[32mDnew-DoJcYwGe.jpeg                      [0m[1;2m  153.81 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[32mMohPng-BJMlmzEI.jpeg                    [0m[1;2m  213.01 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[32mDovixVi-BSEsZO5u.mp4                    [0m[1;2m1,762.91 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[35mstyles-BtUk4BgI.css                     [0m[1;2m  114.80 kB[0m[2m │ gzip: 17.59 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mempty-plugin-adapters-D9UWiqvJ.js       [0m[1;2m    0.22 kB[0m[2m │ gzip:  0.16 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mstart-Ok9K6Nid.js                       [0m[1;2m    0.64 kB[0m[2m │ gzip:  0.39 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mlegal-BjRWkFRa.js                       [0m[1;2m    1.16 kB[0m[2m │ gzip:  0.53 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mcookies-De3G8Mtk.js                     [0m[1;2m    1.64 kB[0m[2m │ gzip:  0.70 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mcreateStart-Dt05N14y.js                 [0m[1;2m    1.65 kB[0m[2m │ gzip:  0.57 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mfaq-Wt1v_hV8.js                         [0m[1;2m    1.75 kB[0m[2m │ gzip:  0.96 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36msitemap-qe_eo6Xy.js                     [0m[1;2m    2.01 kB[0m[2m │ gzip:  0.88 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mtechnologies-D7D8YbAw.js                [0m[1;2m    2.27 kB[0m[2m │ gzip:  1.06 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mterms-DI8p7gFC.js                       [0m[1;2m    2.46 kB[0m[2m │ gzip:  0.94 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mprivacy-DxcwUGsy.js                     [0m[1;2m    2.62 kB[0m[2m │ gzip:  1.08 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mblog-NGGiEamj.js                        [0m[1;2m    2.95 kB[0m[2m │ gzip:  1.32 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mai-research-Bg5rQvnP.js                 [0m[1;2m    3.03 kB[0m[2m │ gzip:  1.27 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mfaq-Dn17VA81.js                         [0m[1;2m    3.08 kB[0m[2m │ gzip:  1.14 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mNeuralBackground-BGFEPwOW.js            [0m[1;2m    3.09 kB[0m[2m │ gzip:  1.38 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mproducts-CR9Hd1zK.js                    [0m[1;2m    3.20 kB[0m[2m │ gzip:  1.43 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[36mindex.js                                       [0m[1;2m    3.27 kB[0m[2m │ gzip:  1.42 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36msolutions-BKWSNWxi.js                   [0m[1;2m    3.43 kB[0m[2m │ gzip:  1.47 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mapply-BdQoTQps.js                       [0m[1;2m    3.67 kB[0m[2m │ gzip:  1.30 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36m_tanstack-start-manifest_v-DBG85s-Q.js  [0m[1;2m    4.03 kB[0m[2m │ gzip:  0.98 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mindustries-Sq1jMbHu.js                  [0m[1;2m    5.17 kB[0m[2m │ gzip:  1.99 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mprimitives-M41mjr59.js                  [0m[1;2m    5.73 kB[0m[2m │ gzip:  1.71 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mprojects-Begtgjhi.js                    [0m[1;2m    6.26 kB[0m[2m │ gzip:  2.17 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mservices-BL5OVgiZ.js                    [0m[1;2m    7.38 kB[0m[2m │ gzip:  2.74 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mcareers-BKp3OuAL.js                     [0m[1;2m    9.12 kB[0m[2m │ gzip:  2.67 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mcontact-DIlg68T0.js                     [0m[1;2m   11.01 kB[0m[2m │ gzip:  3.07 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mcase-studies-DalTEi0V.js                [0m[1;2m   14.81 kB[0m[2m │ gzip:  4.23 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mabout-BHaRGd_m.js                       [0m[1;2m   32.56 kB[0m[2m │ gzip:  7.05 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mroutes-Cvd2G1iZ.js                      [0m[1;2m   33.11 kB[0m[2m │ gzip:  8.14 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mserver-Dz9ZRDqG.js                      [0m[1;2m   58.72 kB[0m[2m │ gzip: 15.11 kB[0m
+[2mnode_modules/.nitro/vite/services/ssr/[0m[2massets/[0m[36mrouter-BTgehg7Q.js                      [0m[1;2m   68.83 kB[0m[2m │ gzip: 15.47 kB[0m
+
+[32m✓ built in 858ms[39m
+
+[90m[[90mnitro[90m [90m5:23:57 PM[90m][39m [35m◐[39m Building [[35mNitro[39m] [2m(preset: [36mcloudflare-module[39m, compatibility: [36m2026-06-30[39m)[22m
+[32m✔[39m Generated public [36m.output/public[39m                            [90mnitro[39m [90m5:23:57 PM[39m
+[36mvite v8.1.0 [32mbuilding nitro environment for production...[36m[39m
+
+[43m[30m WARN [39m[49m [36minlineDynamicImports[39m option is ignored because the [36mcodeSplitting[39m option is specified.
+
+[2Ktransforming (162) [2mnode_modules/@tanstack/router-core/dist/esm/new-process-r[2K[32m✓[0m 562 modules transformed.
+[2Krendering chunks (1)...[2Krendering chunks (2)...[2Krendering chunks (3)...[2Krendering chunks (4)...[2Krendering chunks (5)...[2Krendering chunks (6)...[2Krendering chunks (7)...[2Krendering chunks (8)...[2Krendering chunks (9)...[2Krendering chunks (10)...[2Krendering chunks (11)...[2Krendering chunks (12)...[2Krendering chunks (13)...[2Krendering chunks (14)...[2Krendering chunks (15)...[2Krendering chunks (16)...[2Krendering chunks (17)...[2Krendering chunks (18)...[2Krendering chunks (19)...[2Krendering chunks (20)...[2Krendering chunks (21)...[2Krendering chunks (22)...[2Krendering chunks (23)...[2Krendering chunks (24)...[2Krendering chunks (25)...[2Krendering chunks (26)...[2Krendering chunks (27)...[2Krendering chunks (28)...[2Krendering chunks (29)...[2Krendering chunks (30)...[2Krendering chunks (31)...[2Krendering chunks (32)...[2Krendering chunks (33)...[2Krendering chunks (34)...[2Krendering chunks (35)...[2Krendering chunks (36)...[2Krendering chunks (37)...[2Krendering chunks (38)...[2Krendering chunks (39)...[2Krendering chunks (40)...[2Krendering chunks (41)...[2Krendering chunks (42)...[2Krendering chunks (43)...[2Krendering chunks (44)...[2Krendering chunks (45)...[2Krendering chunks (46)...[2Krendering chunks (47)...[2Kcomputing gzip size...
+[2K[2m.output/server/[0m[36m_ssr/empty-plugin-adapters-D9UWiqvJ.mjs    [0m[1;2m  0.23 kB[0m[2m │ gzip:   0.16 kB[0m
+[2m.output/server/[0m[36m_libs/radix-ui__primitive.mjs              [0m[1;2m  0.42 kB[0m[2m │ gzip:   0.23 kB[0m
+[2m.output/server/[0m[36m_libs/clsx.mjs                             [0m[1;2m  0.55 kB[0m[2m │ gzip:   0.31 kB[0m
+[2m.output/server/[0m[36m_chunks/ssr-renderer.mjs                   [0m[1;2m  0.60 kB[0m[2m │ gzip:   0.36 kB[0m
+[2m.output/server/[0m[36m_ssr/start-Ok9K6Nid.mjs                    [0m[1;2m  0.69 kB[0m[2m │ gzip:   0.42 kB[0m
+[2m.output/server/[0m[36m_libs/tanstack__react-query.mjs            [0m[1;2m  0.73 kB[0m[2m │ gzip:   0.37 kB[0m
+[2m.output/server/[0m[36m_libs/hookable.mjs                         [0m[1;2m  1.16 kB[0m[2m │ gzip:   0.51 kB[0m
+[2m.output/server/[0m[36m_ssr/legal-BjRWkFRa.mjs                    [0m[1;2m  1.48 kB[0m[2m │ gzip:   0.61 kB[0m
+[2m.output/server/[0m[36m_ssr/createStart-Dt05N14y.mjs              [0m[1;2m  1.56 kB[0m[2m │ gzip:   0.57 kB[0m
+[2m.output/server/[0m[36m_runtime.mjs                               [0m[1;2m  1.75 kB[0m[2m │ gzip:   0.79 kB[0m
+[2m.output/server/[0m[36m_ssr/faq-Wt1v_hV8.mjs                      [0m[1;2m  1.78 kB[0m[2m │ gzip:   0.98 kB[0m
+[2m.output/server/[0m[36m_ssr/cookies-De3G8Mtk.mjs                  [0m[1;2m  2.06 kB[0m[2m │ gzip:   0.78 kB[0m
+[2m.output/server/[0m[36m_ssr/sitemap-qe_eo6Xy.mjs                  [0m[1;2m  2.44 kB[0m[2m │ gzip:   0.95 kB[0m
+[2m.output/server/[0m[36m_ssr/technologies-D7D8YbAw.mjs             [0m[1;2m  2.65 kB[0m[2m │ gzip:   1.14 kB[0m
+[2m.output/server/[0m[36m_ssr/terms-DI8p7gFC.mjs                    [0m[1;2m  3.10 kB[0m[2m │ gzip:   1.01 kB[0m
+[2m.output/server/[0m[36m_ssr/ssr.mjs                               [0m[1;2m  3.21 kB[0m[2m │ gzip:   1.42 kB[0m
+[2m.output/server/[0m[36m_ssr/privacy-DxcwUGsy.mjs                  [0m[1;2m  3.23 kB[0m[2m │ gzip:   1.15 kB[0m
+[2m.output/server/[0m[36m_ssr/NeuralBackground-BGFEPwOW.mjs         [0m[1;2m  3.37 kB[0m[2m │ gzip:   1.50 kB[0m
+[2m.output/server/[0m[36m_ssr/blog-NGGiEamj.mjs                     [0m[1;2m  3.47 kB[0m[2m │ gzip:   1.40 kB[0m
+[2m.output/server/[0m[36m_ssr/faq-Dn17VA81.mjs                      [0m[1;2m  3.58 kB[0m[2m │ gzip:   1.23 kB[0m
+[2m.output/server/[0m[36m_ssr/ai-research-Bg5rQvnP.mjs              [0m[1;2m  3.63 kB[0m[2m │ gzip:   1.35 kB[0m
+[2m.output/server/[0m[36m_ssr/products-CR9Hd1zK.mjs                 [0m[1;2m  3.68 kB[0m[2m │ gzip:   1.51 kB[0m
+[2m.output/server/[0m[36m_ssr/solutions-BKWSNWxi.mjs                [0m[1;2m  3.99 kB[0m[2m │ gzip:   1.55 kB[0m
+[2m.output/server/[0m[36m_tanstack-start-manifest_v-DBG85s-Q.mjs    [0m[1;2m  4.09 kB[0m[2m │ gzip:   1.01 kB[0m
+[2m.output/server/[0m[36m_ssr/apply-BdQoTQps.mjs                    [0m[1;2m  4.38 kB[0m[2m │ gzip:   1.41 kB[0m
+[2m.output/server/[0m[36m_ssr/industries-Sq1jMbHu.mjs               [0m[1;2m  5.88 kB[0m[2m │ gzip:   2.10 kB[0m
+[2m.output/server/[0m[36m_ssr/primitives-M41mjr59.mjs               [0m[1;2m  6.73 kB[0m[2m │ gzip:   1.82 kB[0m
+[2m.output/server/[0m[36m_ssr/projects-Begtgjhi.mjs                 [0m[1;2m  7.14 kB[0m[2m │ gzip:   2.29 kB[0m
+[2m.output/server/[0m[36m_ssr/services-BL5OVgiZ.mjs                 [0m[1;2m  7.98 kB[0m[2m │ gzip:   2.87 kB[0m
+[2m.output/server/[0m[36m_libs/h3-v2.mjs                            [0m[1;2m  9.62 kB[0m[2m │ gzip:   2.98 kB[0m
+[2m.output/server/[0m[36m_ssr/careers-BKp3OuAL.mjs                  [0m[1;2m 10.65 kB[0m[2m │ gzip:   2.78 kB[0m
+[2m.output/server/[0m[36m_libs/tanstack__history.mjs                [0m[1;2m 12.09 kB[0m[2m │ gzip:   3.48 kB[0m
+[2m.output/server/[0m[36m_ssr/contact-DIlg68T0.mjs                  [0m[1;2m 13.10 kB[0m[2m │ gzip:   3.25 kB[0m
+[2m.output/server/[0m[36m_libs/h3+rou3+srvx.mjs                     [0m[1;2m 14.22 kB[0m[2m │ gzip:   4.23 kB[0m
+[2m.output/server/[0m[36m_ssr/case-studies-DalTEi0V.mjs             [0m[1;2m 17.13 kB[0m[2m │ gzip:   4.40 kB[0m
+[2m.output/server/[0m[36mindex.mjs                                  [0m[1;2m 17.14 kB[0m[2m │ gzip:   4.94 kB[0m
+[2m.output/server/[0m[36m_ssr/about-BHaRGd_m.mjs                    [0m[1;2m 37.40 kB[0m[2m │ gzip:   7.16 kB[0m
+[2m.output/server/[0m[36m_ssr/routes-Cvd2G1iZ.mjs                   [0m[1;2m 38.56 kB[0m[2m │ gzip:   8.33 kB[0m
+[2m.output/server/[0m[36m_libs/lucide-react.mjs                     [0m[1;2m 38.57 kB[0m[2m │ gzip:   7.94 kB[0m
+[2m.output/server/[0m[36m_libs/tanstack__query-core.mjs             [0m[1;2m 47.92 kB[0m[2m │ gzip:  10.65 kB[0m
+[2m.output/server/[0m[36m_libs/@radix-ui/react-accordion+[...].mjs  [0m[1;2m 56.81 kB[0m[2m │ gzip:  12.82 kB[0m
+[2m.output/server/[0m[36m_ssr/server-Dz9ZRDqG.mjs                   [0m[1;2m 56.90 kB[0m[2m │ gzip:  14.94 kB[0m
+[2m.output/server/[0m[36m_ssr/router-BTgehg7Q.mjs                   [0m[1;2m 74.32 kB[0m[2m │ gzip:  15.84 kB[0m
+[2m.output/server/[0m[36m_libs/@tanstack/router-core+[...].mjs      [0m[1;2m 79.37 kB[0m[2m │ gzip:  19.97 kB[0m
+[2m.output/server/[0m[36m_libs/tailwind-merge.mjs                   [0m[1;2m 88.13 kB[0m[2m │ gzip:  15.66 kB[0m
+[2m.output/server/[0m[36m_libs/framer-motion.mjs                    [0m[1;2m343.51 kB[0m[2m │ gzip:  89.48 kB[0m
+[2m.output/server/[0m[36m_libs/@tanstack/react-router+[...].mjs     [0m[33;1m655.51 kB[0m[2m │ gzip: 137.91 kB[0m
+
+[32m✓ built in 392ms[39m
+
+[90m[[90mnitro[90m [90m5:23:57 PM[90m][39m [43m[30m WARN [39m[49m [cloudflare] Wrangler config [36mmain[39m is overridden and will be ignored.
+
+
+[90m[[90mnitro[90m [90m5:23:57 PM[90m][39m [43m[30m WARN [39m[49m [cloudflare] Wrangler config [36massets[39m is overridden and will be ignored.
+
+[36mℹ[39m Generated [36m.output/server/wrangler.json[39m                           [90m5:23:57 PM[39m
+[36mℹ[39m Generated [36m.wrangler/deploy/config.json[39m                           [90m5:23:57 PM[39m
+[36mℹ[39m Generated [36m.output/public/_headers[39m                                [90m5:23:57 PM[39m
+[36mℹ[39m Generated [36m.output/nitro.json[39m                                     [90m5:23:57 PM[39m
+
+[32m✔[39m You can preview this build using [36mnpx vite preview[39m          [90mnitro[39m [90m5:23:57 PM[39m
+[90m[[90mnitro[90m [90m5:23:57 PM[90m][39m [32m✔[39m You can deploy this build using [36mnpx nitro deploy --prebuilt[39m
+[1G[0K⠙[1G[0K
+=== command -v pm2 >/dev/null 2>&1 || npm install -g pm2 ===
+
+=== cd /root/dovix-main && pm2 start ecosystem.config.cjs --update-env || pm2 restart ecosystem.config.cjs ===
+[32m[PM2] [39mApplying action restartProcessId on app [dovix-ai](ids: [ 0 ])
+[32m[PM2] [39m[dovix-ai](0) ✓
+[90m┌────┬─────────────┬──────────┬──────┬───────────┬──────────┬──────────┐[39m
+[90m│[39m[1m[36m id [39m[22m[90m│[39m[1m[36m name        [39m[22m[90m│[39m[1m[36m mode     [39m[22m[90m│[39m[1m[36m ↺    [39m[22m[90m│[39m[1m[36m status    [39m[22m[90m│[39m[1m[36m cpu      [39m[22m[90m│[39m[1m[36m memory   [39m[22m[90m│[39m
+[90m├────┼─────────────┼──────────┼──────┼───────────┼──────────┼──────────┤[39m
+[90m│[39m[1m[36m [1m[36m0[39m[36m[22m[1m  [39m[22m[90m│[39m dovix-ai    [90m│[39m [7m[1mfork[22m[27m     [90m│[39m 45   [90m│[39m [32m[1monline[22m[39m    [90m│[39m 0%       [90m│[39m 28.3mb   [90m│[39m
+[90m└────┴─────────────┴──────────┴──────┴───────────┴──────────┴──────────┘[39m
+[1m[36mhost metrics[39m[22m | [1mcpu[22m: [32m0.2%[39m | [1mram usage[22m: [32m7.8%[39m |
+
+=== pm2 save ===
+[32m[PM2] [39mSaving current process list...
+[32m[PM2] [39mSuccessfully saved in /root/.pm2/dump.pm2
+
